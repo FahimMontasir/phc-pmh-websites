@@ -92,15 +92,20 @@ section.tint+section,section.vsec+section{border-top-color:transparent}
 
 /* hero */
 .hero .vbtn.wide{margin-top:4px}
-.hero{padding:36px 0 40px;border-top:0;position:relative;overflow:hidden}
-.status{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--p-mute);margin-bottom:18px;flex-wrap:wrap;background:var(--p-tint);border:1px solid var(--p-line);border-radius:999px;padding:5px 12px 5px 10px}
+.hero{padding:48px 0 52px;border-top:0;position:relative;overflow:hidden}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--p-mute);margin-bottom:24px;flex-wrap:wrap;background:var(--p-tint);border:1px solid var(--p-line);border-radius:999px;padding:5px 12px 5px 10px}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--p-line2);display:inline-block}
 .dot.on,.dot.soon{background:var(--p);box-shadow:0 0 0 3px var(--p-line)}
 .dot.soon{animation:pulse 2s ease-in-out infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 6px var(--p-soft)}}
-.hero h1{font-size:30px;margin-bottom:12px;max-width:14em}
+.hero h1{font-size:30px;line-height:1.2;margin-bottom:16px;max-width:14em}
 .hero h1 em{font-style:normal;color:var(--p)}
-.hero .lead{font-size:16px;color:var(--p-mute);max-width:30em;margin-bottom:24px}
+.hero .lead{font-size:15.5px;color:var(--p-mute);max-width:30em;margin-bottom:28px}
+.hero .wrap{display:grid;gap:40px}
+.hero .btn,.notice .btn{min-height:40px;padding:8px 18px;font-size:14px;gap:7px}
+.hero .btn svg,.notice .btn svg{font-size:15px}
+.hero .cta .btn,.notice .cta .btn{flex:0 0 auto}
+.hero .vbtn.wide{border-radius:18px;box-shadow:0 18px 40px -18px var(--p-deep)}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
 .cta .btn{flex:1 1 auto}
 .tasks{list-style:none;border-top:1px solid var(--p-line)}
@@ -317,6 +322,7 @@ body.lock{overflow:hidden}
   .head{display:flex;justify-content:space-between;align-items:flex-end;gap:48px;margin-bottom:48px}
   .kicker{font-size:13px}
   .hero{padding:96px 0 112px}
+  .hero .btn,.notice .btn{min-height:44px;padding:10px 22px;font-size:15px}
   .hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:72px;align-items:center}
   .quick{grid-template-columns:repeat(4,1fr);gap:14px}
   .quick a{padding:18px 20px;font-size:15.5px;gap:14px}
@@ -400,7 +406,7 @@ body.lock{overflow:hidden}
         <h1 data-en="Doctor, tests, physio. <em>All in one place.</em>">ডাক্তার, টেস্ট, ফিজিওথেরাপি। <em>সব এক জায়গায়।</em></h1>
         <p class="lead" data-en="15+ specialist doctors, modern tests and caring staff in Hemayetpur.">হেমায়েতপুরে ১৫+ বিশেষজ্ঞ ডাক্তার, আধুনিক টেস্ট আর আন্তরিক সেবা।</p>
         <div class="cta" style="margin-bottom:0">
-          <a class="btn btn-p" href="tel:+8801343837375"><svg><use href="#i-phone"/></svg><span data-en="Call for a serial">সিরিয়ালের জন্য কল করুন</span></a>
+          <a class="btn btn-p" href="tel:+8801343837375"><svg><use href="#i-phone"/></svg><span data-en="Book a serial">সিরিয়াল দিন</span></a>
           <a class="btn btn-o" href="https://wa.me/8801864325653" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-en="WhatsApp">হোয়াটসঅ্যাপ</span></a>
         </div>
       </div>
